@@ -14,10 +14,14 @@ During my studies at **Queen’s University Belfast**, I gained hands-on experie
 ---
 
 <p align="center">
-  <a href="#"><img alt="GitHub followers" src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=for-the-badge&logo=github&color=blue"/></a>
-  <a href="#"><img alt="GitHub stars" src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=green"/></a>
-  <a href="#"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://github.com/Sutvij/first-page/blob/main/Sutvij%20Chavan.pdf">
+    <img alt="Resume PDF" src="https://img.shields.io/badge/Resume-Download-orange?style=for-the-badge&logo=adobeacrobatreader"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
 </p>
+
 
 ---
 
