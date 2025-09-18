@@ -15,9 +15,9 @@ During my studies at **Queen’s University Belfast**, I gained hands-on experie
 
 <p align="center">
   <a href="https://github.com/Sutvij/first-page/blob/main/Sutvij%20Chavan.pdf">
-    <img alt="Resume PDF" src="https://img.shields.io/badge/Resume-Download-orange?style=for-the-badge&logo=adobeacrobatreader"/>
+    <img alt="Resume PDF" src="https://img.shields.io/badge/Resume-View-darkgreen?style=for-the-badge&logo=adobeacrobatreader"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+  <a href="https://www.linkedin.com/in/sutvijchavan17/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
