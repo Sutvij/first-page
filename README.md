@@ -1,4 +1,4 @@
-# 🌸 Sutvij Chavan  
+# 📊 Sutvij Chavan
 
 **Aspiring Data Analyst | MSc Business Analytics Graduate**  
 
